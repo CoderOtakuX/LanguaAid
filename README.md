@@ -15,6 +15,12 @@
 
 ---
 
+
+https://github.com/user-attachments/assets/1d07a07c-f51c-4285-8874-ebd235b0ca27
+
+
+
+
 ## 💡 Why LanguaAid?
 
 Millions of immigrants and refugees receive critical official documents — such as eviction notices, hospital discharge papers, school registrations, and government correspondence — in languages they do not speak fluively. Misinterpreting these high-stakes notices can lead to severe, life-altering consequences.
